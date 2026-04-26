@@ -1,0 +1,78 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI";
+  background: white;
+}
+
+.card {
+  width: 90%;
+  max-width: 420px;
+  margin: 80px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 15px;
+  text-align: center;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #2bea1e;
+  color: white;
+  border: none;
+  margin-top: 10px;
+}
+
+.book {
+  background: white;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+/* TABLE CONTAINER */
+.table-container {
+  width: 90%;
+  max-width: 800px;
+  margin: 50px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+/* TITLE */
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* HEADER */
+th {
+  background: #251eea;
+  color: white;
+  padding: 12px;
+}
+
+/* ROWS */
+td {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+/* HOVER EFFECT */
+tr:hover {
+  background: #f5f5f5;
+}
